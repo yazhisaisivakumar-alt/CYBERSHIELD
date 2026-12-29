@@ -1,8 +1,8 @@
 # 🛡️ CYBERSHIELD – AI-Powered Cyberbullying Detection
 
-\<p align="center">
-&#x20; \<b>Detect Cyberbullying. Promote Digital Safety.\</b>
-\</p>
+<p align="center">
+  <b>Detect Cyberbullying. Promote Digital Safety.</b>
+</p>
 
 ## 📌 About the Project
 
@@ -28,17 +28,17 @@ It uses Natural Language Processing (NLP) and machine learning algorithms to ana
 
 ## 🛠️ Technologies Used
 
-| Technology          | Purpose                         |
-| ------------------- | ------------------------------- |
-| Python              | Programming language            |
-| Pandas              | Data handling and preprocessing |
-| PyCaret             | Automated machine learning      |
-| Scikit-learn        | Machine learning                |
-| TF-IDF              | Text feature extraction         |
-| Logistic Regression | Classification model            |
-| Naive Bayes         | Model comparison                |
-| Gradio              | Web application interface       |
-| Google Colab        | Development environment         |
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data handling and preprocessing |
+| PyCaret | Automated machine learning |
+| Scikit-learn | Machine learning |
+| TF-IDF | Text feature extraction |
+| Logistic Regression | Classification model |
+| Naive Bayes | Model comparison |
+| Gradio | Web application interface |
+| Google Colab | Development environment |
 
 ## 📂 Dataset Information
 
@@ -84,18 +84,22 @@ Logistic Regression achieved better overall performance on the evaluated test sp
 
 ## 📊 Model Performance
 
-| Evaluation Metric |  Score |
-| ----------------- | -----: |
-| Accuracy          | 81.01% |
-| Precision         | 81.08% |
-| Recall            | 81.01% |
-| F1-Score          | 80.92% |
+| Evaluation Metric | Score |
+|---|---:|
+| Accuracy | 81.01% |
+| Precision | 81.08% |
+| Recall | 81.01% |
+| F1-Score | 80.92% |
 
 *Note: These metrics represent performance on the held-out test split of the 12,000-record sample, not the entire original dataset.*
 
 ## 🖥️ Application Interface
 
 CYBERSHIELD provides an interactive Gradio application.
+
+### Project Demo
+
+![CYBERSHIELD Application](cybershield.png)
 
 **How it works:**
 
@@ -108,21 +112,15 @@ CYBERSHIELD provides an interactive Gradio application.
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/yazhisaisivakumar-alt/CYBERSHIELD.git
-```
+git clone https://github.com/yazhisaisaisivakumar-alt/CYBERSHIELD.git
 
 ### 2. Navigate to the Project Folder
 
-```bash
 cd CYBERSHIELD
-```
 
 ### 3. Install Required Libraries
 
-```bash
 pip install pandas gradio pycaret-core==3.5.0
-```
 
 ### 4. Open the Notebook
 
@@ -136,12 +134,9 @@ Execute the cells in order to load the dataset, preprocess text, train the model
 
 ## 📁 Project Structure
 
-```text
-CYBERSHIELD/
-│
-├── CYBERSHIELD.ipynb
-└── README.md
-```
+- 📓 **CYBERSHIELD.ipynb** – Project notebook
+- 🖼️ **cybershield.png** – Application screenshot
+- 📄 **README.md** – Project documentation
 
 ## 🔮 Future Enhancements
 
@@ -164,8 +159,10 @@ AI & Machine Learning Student
 
 ## 🔗 Project Repository
 
-[View CYBERSHIELD on GitHub](https://github.com/yazhisaisivakumar-alt/CYBERSHIELD)
+[View CYBERSHIELD on GitHub](https://github.com/yazhisaisaisivakumar-alt/CYBERSHIELD)
 
 ---
 
-\<p align="center">   \<b>CYBERSHIELD – Building Safer Digital Communities Through AI.\</b> \</p>
+<p align="center">
+  <b>CYBERSHIELD – Building Safer Digital Communities Through AI.</b>
+</p>
